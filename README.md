@@ -7,8 +7,7 @@ I’m a research assistant and PhD candidate in Mechatronics at Yıldız Technic
 **Selected projects**
 
 - [JILCFA](https://github.com/berkaygurkan/JILCFA): Fault-adaptive locomotion for a simulated Unitree A1. [Project page and demos](https://berkaygurkan.github.io/JILCFA/)
-- [EDS Logger](https://github.com/berkaygurkan/EDS_Logger): STM32 firmware and MATLAB tools from an earlier one-degree-of-freedom experimental project.
-- [Reinforcement Learning](https://github.com/berkaygurkan/Reinforcement-Learning): Notebooks and experiments.
+- [EDS Logger](https://github.com/berkaygurkan/EDS_Logger): STM32 firmware and MATLAB tools for a one-degree-of-freedom experimental setup.
 
 **Side projects & open-source contributions**
 
