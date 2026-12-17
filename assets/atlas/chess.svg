@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
+<title id="title">CHESS</title>
+<desc id="desc">A mint knight and amber rook stand on a timber chessboard beside a twin-dial chess clock.</desc>
+<rect width="360" height="224" fill="#101b2b"/>
+<rect x="12.5" y="12.5" width="335" height="199" fill="none" stroke="#233a4c"/>
+<g stroke="#233a4c" fill="none"><path d="M24 164.5h312 M24 40.5h19 M317 24.5h19 M326.5 24v9"/></g>
+<text x="24" y="36" fill="#83d6c5" font-family="monospace" font-size="13" font-weight="bold">06</text>
+<g stroke-linejoin="round" stroke-linecap="round">
+<!-- Low timber board; diagonal scoring is the wood edge, not additional squares. -->
+<path d="M73 79h163l-36 73H36z" fill="#79573e" stroke="#d4a16a" stroke-width="1.6"/><path d="M36 152h164v5H36z" fill="#694d39"/><path d="M200 152l36-73v5l-36 73z" fill="#513e36"/>
+<polygon points="76.0,83.0 228.0,83.0 195.2,145.4 43.2,145.4" fill="#4f4740"/>
+<g fill="#be9064"><polygon points="76.0,83.0 95.0,83.0 90.9,90.8 71.9,90.8"/><polygon points="114.0,83.0 133.0,83.0 128.9,90.8 109.9,90.8"/><polygon points="152.0,83.0 171.0,83.0 166.9,90.8 147.9,90.8"/><polygon points="190.0,83.0 209.0,83.0 204.9,90.8 185.9,90.8"/><polygon points="90.9,90.8 109.9,90.8 105.8,98.6 86.8,98.6"/><polygon points="128.9,90.8 147.9,90.8 143.8,98.6 124.8,98.6"/><polygon points="166.9,90.8 185.9,90.8 181.8,98.6 162.8,98.6"/><polygon points="204.9,90.8 223.9,90.8 219.8,98.6 200.8,98.6"/><polygon points="67.8,98.6 86.8,98.6 82.7,106.4 63.7,106.4"/><polygon points="105.8,98.6 124.8,98.6 120.7,106.4 101.7,106.4"/><polygon points="143.8,98.6 162.8,98.6 158.7,106.4 139.7,106.4"/><polygon points="181.8,98.6 200.8,98.6 196.7,106.4 177.7,106.4"/><polygon points="82.7,106.4 101.7,106.4 97.6,114.2 78.6,114.2"/><polygon points="120.7,106.4 139.7,106.4 135.6,114.2 116.6,114.2"/><polygon points="158.7,106.4 177.7,106.4 173.6,114.2 154.6,114.2"/><polygon points="196.7,106.4 215.7,106.4 211.6,114.2 192.6,114.2"/><polygon points="59.6,114.2 78.6,114.2 74.5,122.0 55.5,122.0"/><polygon points="97.6,114.2 116.6,114.2 112.5,122.0 93.5,122.0"/><polygon points="135.6,114.2 154.6,114.2 150.5,122.0 131.5,122.0"/><polygon points="173.6,114.2 192.6,114.2 188.5,122.0 169.5,122.0"/><polygon points="74.5,122.0 93.5,122.0 89.4,129.8 70.4,129.8"/><polygon points="112.5,122.0 131.5,122.0 127.4,129.8 108.4,129.8"/><polygon points="150.5,122.0 169.5,122.0 165.4,129.8 146.4,129.8"/><polygon points="188.5,122.0 207.5,122.0 203.4,129.8 184.4,129.8"/><polygon points="51.4,129.8 70.4,129.8 66.3,137.6 47.3,137.6"/><polygon points="89.4,129.8 108.4,129.8 104.3,137.6 85.3,137.6"/><polygon points="127.4,129.8 146.4,129.8 142.3,137.6 123.3,137.6"/><polygon points="165.4,129.8 184.4,129.8 180.3,137.6 161.3,137.6"/><polygon points="66.3,137.6 85.3,137.6 81.2,145.4 62.2,145.4"/><polygon points="104.3,137.6 123.3,137.6 119.2,145.4 100.2,145.4"/><polygon points="142.3,137.6 161.3,137.6 157.2,145.4 138.2,145.4"/><polygon points="180.3,137.6 199.3,137.6 195.2,145.4 176.2,145.4"/></g>
+<ellipse cx="117" cy="120" rx="18" ry="4" fill="#101b2b" opacity=".55"/><ellipse cx="176" cy="104" rx="14" ry="3.7" fill="#101b2b" opacity=".55"/>
+<!-- Hand-drawn knight and rook, distinct even when the board is scaled down. -->
+<path d="M104 114q-1-9 4-17l5-8-8 4-6-3 2-6 9-11 6-3-2-10 8 5 5-1q10 7 11 19t-9 30l2 4h-29z" fill="#91d5c4" stroke="#162b37" stroke-width="2"/>
+<path d="M121 66q8 9 9 18t-7 25m-11-23 4-2" fill="none" stroke="#497d79" stroke-width="1.8"/><path d="M110 78l2-1" stroke="#101b2b" stroke-width="2.5"/><path d="M101 114h29l3 5h-35z" fill="#83d6c5" stroke="#162b37" stroke-width="2"/>
+<path d="M165 72v-8h5v4h4v-4h6v4h4v-4h5v9l-4 5h-17z M169 78h15l-1 13 4 7h-22l5-7z M164 98h24l2 5h-28z" fill="#e7b781" stroke="#25303a" stroke-width="1.8"/><path d="M173 81v8" stroke="#f4d6a9" stroke-width="1.5"/>
+<!-- Mechanical-style chess clock with separate buttons and hands. -->
+<path d="M244 74h12v5h-12zm42 0h12v5h-12z" fill="#e1ad73"/><path d="M238 79h67l5 36h-76z" fill="#243d48" stroke="#83d6c5" stroke-width="1.8"/><path d="M235 115h74v4h-74z" fill="#3f5660"/>
+<g fill="#132331" stroke="#72969b" stroke-width="1.5"><circle cx="252" cy="97" r="12.2"/><circle cx="288" cy="97" r="12.2"/></g>
+<path d="M252 88v2m0 14v2m-9-9h2m14 0h2m27-9v2m0 14v2m-9-9h2m14 0h2" stroke="#66848c"/>
+<path d="M252 91v6l5 3m31-10v7l-4 4" fill="none" stroke="#e9edf0" stroke-width="1.8"/><circle cx="252" cy="97" r="1.6" fill="#efb367"/><circle cx="288" cy="97" r="1.6" fill="#efb367"/>
+</g>
+<text x="24" y="197" fill="#e9edf0" font-family="monospace" font-size="23" font-weight="bold" letter-spacing=".6">CHESS</text>
+</svg>

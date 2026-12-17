@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
+<title id="title">BILLIARDS</title>
+<desc id="desc">An angled cue aims at a white ball and the eight ball; a dashed shot track sits beside a timer and power gauge.</desc>
+<rect width="360" height="224" fill="#101b2b"/>
+<rect x="12.5" y="12.5" width="335" height="199" fill="none" stroke="#233a4c"/>
+<g stroke="#233a4c" fill="none"><path d="M24 164.5h312 M24 40.5h19 M317 24.5h19 M326.5 24v9"/></g>
+<text x="24" y="36" fill="#83d6c5" font-family="monospace" font-size="13" font-weight="bold">05</text>
+<g stroke-linejoin="round" stroke-linecap="round">
+<!-- Top-down practice table; the dashed cue-ball track distinguishes the shot from the cue. -->
+<rect x="43" y="49" width="226" height="98" rx="9" fill="#503e37" stroke="#c29162" stroke-width="2"/>
+<rect x="50" y="56" width="212" height="84" rx="4" fill="#284852" stroke="#71918a"/>
+<path d="M57 62h198l-5 5H62zm0 72h198l-5-5H62zM56 63v69l5-5V68zm200 0v69l-5-5V68z" fill="#345a61"/>
+<g fill="#101b2b"><circle cx="53" cy="59" r="5"/><circle cx="156" cy="58" r="4.5"/><circle cx="259" cy="59" r="5"/><circle cx="53" cy="137" r="5"/><circle cx="156" cy="138" r="4.5"/><circle cx="259" cy="137" r="5"/></g>
+<g fill="#d9b68d"><circle cx="88" cy="53" r="1.1"/><circle cx="121" cy="53" r="1.1"/><circle cx="191" cy="53" r="1.1"/><circle cx="224" cy="53" r="1.1"/><circle cx="88" cy="143" r="1.1"/><circle cx="121" cy="143" r="1.1"/><circle cx="191" cy="143" r="1.1"/><circle cx="224" cy="143" r="1.1"/></g>
+<path d="M135 111l44-18 M209 82l39-18" stroke="#83d6c5" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M241 64l7-1-4 6" stroke="#83d6c5" stroke-width="1.5" fill="none"/>
+<path d="M40 153l72-31" stroke="#e1a765" stroke-width="4"/><path d="M75 138l36-15" stroke="#efcf98" stroke-width="2.5"/><path d="M110 123l4-2" stroke="#83d6c5" stroke-width="2.5"/>
+<circle cx="125" cy="116" r="8" fill="#172d39" opacity=".65"/><circle cx="125" cy="114" r="7.5" fill="#e9edf0"/><circle cx="123" cy="111" r="1.5" fill="#fff"/>
+<circle cx="194" cy="89" r="12" fill="#101b2b" stroke="#55757c"/><circle cx="194" cy="87" r="6" fill="#e9edf0"/><path d="M194 86.5c-4-1-2.5-4 0-4s4 3 0 4c-4 1-3.5 4.5 0 4.5s4-3.5 0-4.5z" fill="none" stroke="#172636" stroke-width="1.25"/>
+<!-- Stopwatch inset and stepped cue-power indicator. -->
+<path d="M289 66v-5h8v5m-11 4-3-3m18 3 3-3" fill="none" stroke="#efb367" stroke-width="2.5"/><circle cx="293" cy="85" r="17" stroke="#efb367" stroke-width="2.2" fill="#152a37"/>
+<path d="M293 72v3m13 10h-3m-10 13v-3m-13-10h3" stroke="#72878d"/><path d="M293 85l7-8" stroke="#e9edf0" stroke-width="2.4"/><circle cx="293" cy="85" r="2.5" fill="#83d6c5"/>
+<g fill="#83d6c5"><path d="M279 126h4v4h-4zm7-4h4v8h-4zm7-4h4v12h-4z"/></g><path d="M300 114h4v16h-4z" fill="#334b5a"/>
+</g>
+<text x="24" y="197" fill="#e9edf0" font-family="monospace" font-size="23" font-weight="bold" letter-spacing=".6">BILLIARDS</text>
+</svg>
