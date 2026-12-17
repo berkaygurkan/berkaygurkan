@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/robotics-lab-8bit.svg" width="960" alt="Berkay Gürkan, Quadruped Robotics. A pixel-art quadruped in a night-time robotics test bay." />
+  <img src="assets/robotics-test-bay.svg" width="960" alt="A pixel-art quadruped on a testing platform inside a dark robotics bay." />
 </p>
-
-<h1 align="center">Berkay Gürkan</h1>
 
 <p align="center">
   <strong>Research assistant &amp; PhD candidate · Mechatronics · Yıldız Technical University</strong><br />
