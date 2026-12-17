@@ -1,15 +1,24 @@
-# Berkay Gürkan
+<p align="center">
+  <img src="assets/robotics-lab-8bit.svg" width="960" alt="Berkay Gürkan, Quadruped Robotics. A pixel-art quadruped in a night-time robotics test bay." />
+</p>
 
-I’m a research assistant and PhD candidate in Mechatronics at Yıldız Technical University. I study how quadruped robots adapt to actuator faults, using reinforcement learning and simulation.
+<h1 align="center">Berkay Gürkan</h1>
 
-[![AVESİS: Academic profile](https://img.shields.io/badge/AVES%C4%B0S-Academic%20profile-24476B)](https://avesis.yildiz.edu.tr/bgurkan) [![JILCFA: Project and demos](https://img.shields.io/badge/JILCFA-Project%20%26%20demos-35685D)](https://berkaygurkan.github.io/JILCFA/)
+<p align="center">
+  <strong>Research assistant &amp; PhD candidate · Mechatronics · Yıldız Technical University</strong><br />
+  <a href="https://avesis.yildiz.edu.tr/bgurkan">Academic profile</a>
+  &nbsp;·&nbsp;
+  <a href="https://berkaygurkan.github.io/JILCFA/">Robotics demos</a>
+</p>
 
-**Selected projects**
+I study how four-legged robots keep moving when an actuator stops working. My research combines reinforcement learning, gait analysis, and simulation.
 
-- [JILCFA](https://github.com/berkaygurkan/JILCFA): Fault-adaptive locomotion for a simulated Unitree A1. [Project page and demos](https://berkaygurkan.github.io/JILCFA/)
-- [EDS Logger](https://github.com/berkaygurkan/EDS_Logger): STM32 firmware and MATLAB tools for a one-degree-of-freedom experimental setup.
+### ［01］ Research missions
 
-**Side projects & open-source contributions**
+- **[JILCFA](https://github.com/berkaygurkan/JILCFA)** · Fault-adaptive locomotion for a simulated Unitree A1. [Watch the demos →](https://berkaygurkan.github.io/JILCFA/)
+- **[EDS Logger](https://github.com/berkaygurkan/EDS_Logger)** · STM32 firmware and MATLAB tools for a one-degree-of-freedom experimental setup.
 
-- [Overtime Studio fork](https://github.com/berkaygurkan/overtime-studio): Added native macOS support, including AppKit window, Dock, and notch controls ([merged PR](https://github.com/muratcanpayir/overtime-studio/pull/1)).
-- [Chalk & Felt fork](https://github.com/berkaygurkan/chalk-and-felt): Added billiards practice and shot-clock modes, plus timed online chess and three bot levels ([billiards PR](https://github.com/muratcanpayir/chalk-and-felt/pull/1), [chess PR](https://github.com/muratcanpayir/chalk-and-felt/pull/2)).
+### ［02］ Side quests
+
+- **[Overtime Studio](https://github.com/berkaygurkan/overtime-studio)** · Contributed native macOS support, including AppKit windows, Dock behavior, and notch controls. [Merged PR →](https://github.com/muratcanpayir/overtime-studio/pull/1)
+- **[Chalk &amp; Felt](https://github.com/berkaygurkan/chalk-and-felt)** · Contributed billiards practice and shot-clock modes, plus timed online chess and three bot levels. [Billiards PR](https://github.com/muratcanpayir/chalk-and-felt/pull/2)
