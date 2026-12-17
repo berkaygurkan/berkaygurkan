@@ -1,0 +1,219 @@
+\documentclass[tikz,border=0pt,multi=tikzpicture]{standalone}
+\usetikzlibrary{calc}
+% Standalone illustrative pixel animation. No measurements or telemetry.
+% Origin is top left. Export at 300 x 100 px, antialiasing off, then scale by 3x.
+\definecolor{ink}{HTML}{101D2E}
+\definecolor{navy}{HTML}{142537}
+\definecolor{beam}{HTML}{243E4F}
+\definecolor{shell}{HTML}{29414E}
+\definecolor{baydeep}{HTML}{133342}
+\definecolor{bay}{HTML}{254955}
+\definecolor{bayshine}{HTML}{2B525A}
+\definecolor{rail}{HTML}{375765}
+\definecolor{mesh}{HTML}{40656A}
+\definecolor{dimmint}{HTML}{609490}
+\definecolor{mist}{HTML}{87B5AC}
+\definecolor{mint}{HTML}{B2E3CE}
+\definecolor{green}{HTML}{4EB5A0}
+\definecolor{dawn}{HTML}{D2D7BA}
+\definecolor{ivory}{HTML}{F2EBD1}
+\definecolor{body}{HTML}{94AAA2}
+\definecolor{farbody}{HTML}{607F89}
+\definecolor{servo}{HTML}{3C5866}
+\definecolor{deepservo}{HTML}{1A3142}
+\definecolor{smoke}{HTML}{527582}
+\definecolor{shadow}{HTML}{223C49}
+\definecolor{blackglass}{HTML}{122635}
+\definecolor{amber}{HTML}{F4A85D}
+\definecolor{amberglow}{HTML}{FFDA91}
+\newcommand\panel[2]{%
+ \begin{scope}[shift={({#1},0)},xscale=#2]
+  \fill[navy] (0,26)--(27,26)--(40,32)--(40,57)--(32,63)--(0,63)--cycle;
+  \draw[beam,line width=1.35pt] (0,26)--(27,26)--(40,32)--(40,57)--(32,63)--(0,63)--cycle;
+  \fill[blackglass] (2,29)--(25,29)--(36,33)--(36,45)--(2,45)--cycle;
+  \foreach \yy in {34,39,44} {\draw[beam,line width=.65pt] (2,\yy)--(36,\yy);}
+  \foreach \xx in {7,12,17,22,27,32} {\draw[beam,line width=.6pt] (\xx,33)--(\xx,44);}
+  \draw[dimmint,line width=1.2pt] (3,41)--(8,41)--(12,37)--(16,37)--(19,33)--(21,33)--(22,42)--(26,42)--(29,38)--(33,38)--(36,41);
+  \foreach \lev/\ext in {48/15,51/23,54/11} {
+   \fill[rail] (4,\lev) rectangle (32,{\lev+1});
+   \fill[dimmint] (4,\lev) rectangle (\ext,{\lev+1});
+  }
+  \fill[mint] (4,58) rectangle (6,60); \fill[dimmint] (8,58) rectangle (10,60);
+  \fill[rail] (12,58) rectangle (14,60);
+  \fill[rail] (29,58) rectangle (32,59);
+ \end{scope}%
+}
+\newcommand\room[1]{%
+ \fill[ink] (0,0) rectangle (300,100);
+ \fill[shell] (2,2) rectangle (298,98);
+ \fill[navy] (3,3) rectangle (297,97);
+ \fill[ink] (4,4) rectangle (296,95);
+ % Light-baffled ceiling and rear bay walls.
+ \fill[navy] (4,4)--(82,4)--(114,20)--(114,56)--(4,73)--cycle;
+ \fill[navy] (296,4)--(218,4)--(186,20)--(186,56)--(296,73)--cycle;
+ \fill[baydeep] (94,17)--(111,12)--(189,12)--(206,17)--(206,57)--(94,57)--cycle;
+ \fill[bay] (104,23)--(120,15)--(180,15)--(196,23)--(196,54)--(104,54)--cycle;
+ \fill[bayshine] (117,28)--(127,20)--(173,20)--(183,28)--(183,54)--(117,54)--cycle;
+ \foreach \xx in {95,107,120,135,150,165,180,193,205}{\draw[bay!62!deepservo,line width=.68pt] (\xx,22)--(\xx,57);}
+ \foreach \yy in {24,33,42,51}{\draw[bay!62!deepservo,line width=.68pt] (95,\yy)--(205,\yy);}
+ \fill[rail] (109,7) rectangle (191,8);
+ \fill[mist] (124,7) rectangle (176,8);
+ \fill[rail] (116,9) rectangle (184,10);
+ \foreach \xx/\dir in {8/1,292/-1}{
+  \begin{scope}[shift={(\xx,0)},xscale=\dir]
+   \draw[beam,line width=1pt] (0,13)--(49,13)--(77,24);
+   \draw[dimmint,line width=1.2pt] (38,17)--(51,17)--(62,23)--(73,23);
+   \draw[rail,line width=1pt] (39,19)--(51,19)--(62,25)--(73,25);
+   \foreach \yy in {37,42,47,52} {\fill[rail] (53,\yy)--(76,{\yy+2})--(78,{\yy+3})--(53,{\yy+1})--cycle;}
+  \end{scope}
+ }
+ \panel{21}{1}\panel{279}{-1}
+ % Floor perspective, independent of treadmill movement.
+ \fill[navy] (4,75)--(94,56)--(206,56)--(296,75)--(296,95)--(4,95)--cycle;
+ \foreach \xx in {-40,-12,16,44,72,100,128,156,184,212,240,268,296,324,352}
+  {\draw[beam,line width=.8pt] ({150+(\xx-150)*.32},56)--(\xx,96);}
+ \foreach \xx/\yy in {83/60,60/66,36/74,13/84,4/94}
+  {\draw[beam,line width=.65pt] (\xx,\yy)--({300-\xx},\yy);}
+ % Treadmill frame: side and end cheeks, on the same perspective as the legs.
+ \fill[blackglass] (54,83)--(83,59)--(219,59)--(250,81)--(250,89)--(237,94)--(58,94)--(54,90)--cycle;
+ \fill[rail] (57,82)--(85,62)--(217,62)--(247,82)--(246,87)--(237,91)--(61,91)--(57,88)--cycle;
+ \fill[mesh] (57,82)--(85,62)--(217,62)--(247,82)--(239,86)--(63,86)--cycle;
+ \fill[deepservo] (70,81)--(92,64)--(211,64)--(233,81)--cycle;
+ \begin{scope}
+  \clip (70,81)--(92,64)--(211,64)--(233,81)--cycle;
+  % Slats travel left by precisely the same amount as the planted paws.
+  % At 16 frames the belt has travelled exactly 24 px, a repeating pitch.
+  \foreach \n in {0,...,8}{
+   \pgfmathsetmacro\slat{60+24*\n-1.5*#1}
+   \fill[rail] ({\slat+4},64)--({\slat+6},64)--(\slat,81)--({\slat-2},81)--cycle;
+   \fill[mesh] ({\slat+4},65)--({\slat+5},65)--({\slat+4},67)--({\slat+3},67)--cycle;
+  }
+  \draw[mesh,line width=.62pt] (73,73)--(231,73);
+ \end{scope}
+ \draw[mist,line width=1.05pt] (57,82)--(63,86)--(239,86)--(247,82);
+ \draw[mesh,line width=.85pt] (61,91)--(237,91)--(246,87);
+ \foreach \xx in {65,69,73,225,229,233} {\fill[smoke] (\xx,88)rectangle({\xx+2},89);}
+ \fill[amber] (61,83)rectangle(65,84);\fill[amber] (235,83)rectangle(239,84);
+ \foreach \xx/\yy/\dx/\dy in {8/8/1/1,292/8/-1/1,8/91/1/-1,292/91/-1/-1}{
+  \draw[dimmint,line width=1pt] ({\xx+\dx*6},\yy)--(\xx,\yy)--(\xx,{\yy+\dy*4});
+ }
+}
+% Measured in source pixels, each limb is a 2-link equal-length IK chain.
+% Four-beat order: near hind, far front, far hind, near front.
+% Offset palette, apparent floor height and small x offset make silhouettes distinct.
+\newcommand\gaitpos[5]{%
+ % #1 identifier, #2 hip-x, #3 projected hip-y, #4 floor-y, #5 phase offset
+ \pgfmathsetmacro\ph{mod(\fno+#5,16)}
+ \pgfmathsetmacro\prog{(\ph-12)/4}
+ \pgfmathsetmacro\lift{ifthenelse(\ph<12,0,8*sin(180*\prog))}
+ \pgfmathsetmacro\toe{ifthenelse(\ph<12,9-1.5*\ph,-9+18*\prog)}
+ \pgfmathsetmacro\fa{#2+\toe+1}
+ \pgfmathsetmacro\fb{#4-\lift}
+ \pgfmathsetmacro\hy{#3+\float}
+ \pgfmathsetmacro\dx{\fa-#2}
+ \pgfmathsetmacro\dy{\fb-\hy}
+ \pgfmathsetmacro\dist{max(1,sqrt(\dx*\dx+\dy*\dy))}
+ \pgfmathsetmacro\kneeoffset{sqrt(max(0,21*21-\dist*\dist/4))}
+ \pgfmathsetmacro\ka{#2+\dx/2-\dy/\dist*\kneeoffset}
+ \pgfmathsetmacro\kb{\hy+\dy/2+\dx/\dist*\kneeoffset}
+ \coordinate (#1hip) at (#2,\hy);
+ \coordinate (#1knee) at (\ka,\kb);
+ \coordinate (#1foot) at (\fa,\fb);
+ \coordinate (#1shadow) at (\fa,#4);
+}
+\newcommand\contactmark[2]{%
+ \begin{scope}[shift={(#1shadow)}]
+ \fill[shadow] (-6,0)--(-3,-1)--(4,-1)--(7,0)--(5,1)--(-5,1)--cycle;
+ \ifnum#2=1 \fill[green!65!mesh](-3,1)rectangle(4,2);\fi
+ \end{scope}%
+}
+\newcommand\bendleg[4]{%
+ % prefix, shell/highlight pair, knee casing color.
+ \draw[deepservo,line width=7.25pt] (#1hip)--(#1knee);
+ \draw[#2,line width=5.1pt] (#1hip)--(#1knee);
+ \draw[#3,line width=1.15pt] ($(#1hip)+(-1,0)$)--($(#1knee)+(-1,0)$);
+ \draw[deepservo,line width=4.65pt] (#1knee)--(#1foot);
+ \draw[#2,line width=2.65pt] (#1knee)--(#1foot);
+ \draw[#3,line width=.85pt] ($(#1knee)+(0,1)$)--($(#1foot)+(0,0)$);
+ \begin{scope}[shift={(#1knee)}]
+   \fill[deepservo](-4,-2)--(-2,-4)--(3,-4)--(5,-2)--(5,2)--(3,4)--(-2,4)--(-4,2)--cycle;
+   \fill[#4] (-3,-1)--(-1,-3)--(2,-3)--(4,-1)--(4,1)--(2,3)--(-1,3)--(-3,1)--cycle;
+   \fill[#3](-1,-1)rectangle(2,1);
+ \end{scope}
+ \begin{scope}[shift={(#1foot)}]
+  \fill[blackglass](-4,-2)--(-2,-3)--(3,-3)--(5,-1)--(5,0)--(-4,0)--cycle;
+  \fill[#2](-3,-2)rectangle(3,-1);\fill[#3](-2,-2)rectangle(1,-1);
+ \end{scope}%
+}
+\newcommand\hipcase[2]{%
+ \begin{scope}[shift={(#1hip)}]
+  \fill[deepservo](-7,-3)--(-3,-7)--(3,-7)--(7,-4)--(7,4)--(3,7)--(-3,7)--(-7,3)--cycle;
+  \fill[dawn](-6,-3)--(-3,-6)--(3,-6)--(6,-3)--(6,3)--(3,6)--(-3,6)--(-6,3)--cycle;
+  \fill[servo](-4,-2)--(-2,-4)--(2,-4)--(4,-2)--(4,2)--(2,4)--(-2,4)--(-4,2)--cycle;
+  \fill[#2](-2,-1)--(-1,-2)--(1,-2)--(2,-1)--(2,1)--(1,2)--(-1,2)--(-2,1)--cycle;
+  \fill[ivory](-5,-3)rectangle(-3,-2);
+ \end{scope}%
+}
+\newcommand\chassis{%
+ \begin{scope}[yshift={-\float*1pt}]
+  % Fresh perspective projection of the A1 silhouette cues: dorsal module,
+  % short camera nose, long side casing, separate motor housings and thin distal links.
+  % Base shadow and lower edge.
+  \fill[blackglass] (105,28)--(115,21)--(178,19)--(194,22)--(202,26)--(202,34)--(191,41)--(173,46)--(112,46)--(104,42)--cycle;
+  \fill[deepservo] (110,35)--(169,33)--(192,28)--(198,31)--(194,38)--(173,45)--(112,45)--(108,41)--cycle;
+  \fill[servo] (112,36)--(172,34)--(191,29)--(191,36)--(170,44)--(115,44)--cycle;
+  \fill[smoke] (116,39)--(168,37)--(172,35)--(173,40)--(162,43)--(117,43)--cycle;
+  % Top and side panels, sliced along the geometric planes.
+  \fill[body] (104,31)--(111,24)--(123,18)--(178,16)--(194,20)--(201,25)--(198,31)--(172,39)--(112,41)--(104,37)--cycle;
+  \fill[dawn] (104,30)--(112,24)--(123,18)--(178,16)--(193,20)--(199,24)--(194,27)--(171,34)--(112,36)--(104,34)--cycle;
+  \fill[ivory] (108,28)--(122,19)--(178,17)--(188,18)--(181,20)--(126,22)--(111,31)--(107,31)--cycle;
+  \fill[farbody] (112,36)--(170,34)--(177,31)--(174,36)--(166,38)--(114,40)--cycle;
+  \fill[mist] (113,35)--(166,33)--(170,34)--(116,37)--cycle;
+  \fill[deepservo] (104,32)--(107,32)--(107,38)--(104,38)--cycle;
+  \fill[amber] (105,35)rectangle(107,36);
+  % Dorsal insert and ventilation cuts.
+  \fill[servo] (124,25)--(134,20)--(161,19)--(169,21)--(162,23)--(133,27)--cycle;
+  \fill[body] (130,23)--(136,21)--(159,20)--(163,21)--(157,22)--(135,25)--cycle;
+  \foreach \xx in {137,141,145,149,153}{
+    \fill[deepservo] (\xx,{24-(\xx-137)/12})rectangle({\xx+2},{25-(\xx-137)/12});}
+  \foreach \xx in {132,136,140,144,148,152,156,160}{
+    \fill[deepservo] (\xx,{36-(\xx-132)/14})rectangle({\xx+2},{37-(\xx-132)/14});}
+  % Frontal field-of-view block and the off-centre glass camera.
+  \fill[farbody] (182,20)--(194,20)--(201,23)--(202,29)--(199,34)--(188,37)--(183,34)--cycle;
+  \fill[ivory] (184,19)--(194,18)--(200,21)--(200,23)--(191,26)--(184,25)--cycle;
+  \fill[blackglass] (187,27)--(199,23)--(201,25)--(201,30)--(198,32)--(187,35)--cycle;
+  \fill[smoke] (193,28)--(196,26)--(198,27)--(198,30)--(195,31)--(193,30)--cycle;
+  \fill[amberglow] (195,28)rectangle(197,29);
+  \fill[dimmint] (189,31)rectangle(192,32);
+ \end{scope}%
+}
+\newcommand\walkframe[1]{%
+ \begingroup
+ \def\fno{#1}
+ \pgfmathsetmacro\float{round(.72*cos(45*#1))}
+ \begin{tikzpicture}[x=1pt,y=-1pt,line cap=rect,line join=bevel]
+ \path[use as bounding box] (0,0) rectangle (300,100);
+ \clip (0,0) rectangle (300,100);
+ \room{#1}
+ \fill[shadow] (106,75)--(126,69)--(179,69)--(200,72)--(203,76)--(194,81)--(122,82)--(106,79)--cycle;
+ \gaitpos{farhind}{135}{32}{70}{8}
+ \gaitpos{farfront}{196}{29}{68}{12}
+ \gaitpos{nearhind}{117}{41}{81}{0}
+ \gaitpos{nearfront}{180}{37}{79}{4}
+ \pgfmathtruncatemacro\contactA{mod(#1+8,16)<12}
+ \pgfmathtruncatemacro\contactB{mod(#1+12,16)<12}
+ \pgfmathtruncatemacro\contactC{mod(#1,16)<12}
+ \pgfmathtruncatemacro\contactD{mod(#1+4,16)<12}
+ \contactmark{farhind}{\contactA}\contactmark{farfront}{\contactB}
+ \contactmark{nearhind}{\contactC}\contactmark{nearfront}{\contactD}
+ \bendleg{farhind}{farbody}{mist}{smoke}
+ \bendleg{farfront}{farbody}{mist}{smoke}
+ \chassis
+ \bendleg{nearhind}{body}{ivory}{farbody}\bendleg{nearfront}{body}{ivory}{farbody}
+ \hipcase{nearhind}{mist}\hipcase{nearfront}{amber}
+ \end{tikzpicture}
+ \endgroup
+}
+\begin{document}
+\foreach \step in {0,...,15}{\walkframe{\step}}
+\end{document}

@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/robotics-test-bay.svg" width="960" alt="A pixel-art quadruped on a testing platform inside a dark robotics bay." />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/robot-walk.png" />
+    <img src="assets/robot-walk.gif" width="900" alt="Pixel-art Unitree A1–style quadruped walking on a test platform." />
+  </picture>
 </p>
 
 <p align="center">
