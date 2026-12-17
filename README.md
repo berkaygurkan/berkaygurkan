@@ -1,11 +1,4 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/a1-treadmills.png" />
-    <img src="assets/a1-treadmills.gif" width="900" alt="Three pixel-art Unitree A1 quadrupeds walking on separate treadmills." />
-  </picture>
-</p>
-
-<p align="center">
   <strong>Research assistant &amp; PhD candidate · Mechatronics · Yıldız Technical University</strong><br />
   <a href="https://avesis.yildiz.edu.tr/bgurkan">Academic profile</a>
   &nbsp;·&nbsp;
