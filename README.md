@@ -1,12 +1,19 @@
-**Research assistant & PhD candidate in Mechatronics** at Yıldız Technical University.
+## Berkay Gürkan
 
-I study how four-legged robots keep moving after an actuator fails. My work brings together reinforcement learning, gait analysis, and simulation.
+I’m a research assistant and PhD candidate in Mechatronics Engineering at **Yıldız Technical University** in Istanbul.
 
-[Academic profile](https://avesis.yildiz.edu.tr/bgurkan) · [Robotics demos](https://berkaygurkan.github.io/JILCFA/) · [Project atlas](#project-atlas)
+How well can a four-legged robot follow a turn after one of its joints fails? I use reinforcement learning and gait analysis to study how robots adapt in simulation and what they gain from knowing which joint failed.
 
-### Research & tools
+[Academic profile](https://avesis.yildiz.edu.tr/bgurkan) · [ORCID](https://orcid.org/0000-0001-8445-5536) · [Project atlas](#project-atlas)
 
-- **[JILCFA](https://github.com/berkaygurkan/JILCFA)** — Fault-adaptive locomotion in simulation on Unitree A1. [Project page & demos](https://berkaygurkan.github.io/JILCFA/)
+### [QuadFaultBench](https://github.com/berkaygurkan/QuadFaultBench)
+
+Our benchmark compares six locomotion policies on a simulated Unitree A1. In the [interactive replays](https://berkaygurkan.github.io/QuadFaultBench/#demos), you can watch four policies face the same fault and compare foot contact, body motion and mechanical power as the robot walks.
+
+[Project page](https://berkaygurkan.github.io/QuadFaultBench/) · [Methods](https://berkaygurkan.github.io/QuadFaultBench/#methods) · [Results](https://berkaygurkan.github.io/QuadFaultBench/#results) · [Manuscript under review](https://berkaygurkan.github.io/QuadFaultBench/#release)
+
+### Other research & tools
+
 - **[EDS Logger](https://github.com/berkaygurkan/EDS_Logger)** — STM32 firmware and MATLAB tools for a one-degree-of-freedom experimental setup.
 - **[ThesisQuadruped](https://github.com/berkaygurkan/ThesisQuadruped)** — Public scaffold for my doctoral work on meta-RL and fault tolerance. [Project setup PR](https://github.com/berkaygurkan/ThesisQuadruped/pull/1)
 
@@ -20,7 +27,7 @@ I study how four-legged robots keep moving after an actuator fails. My work brin
 ### Project atlas
 
 <p>
-  <a href="https://berkaygurkan.github.io/JILCFA/"><img width="174" src="assets/atlas/jilcfa.svg" alt="JILCFA: quadruped gait and foot-contact illustration; opens the project demos." /></a>
+  <a href="https://berkaygurkan.github.io/QuadFaultBench/#demos"><img width="174" src="assets/atlas/jilcfa.svg" alt="QuadFaultBench: quadruped gait and foot-contact illustration; opens the project demos." /></a>
   <a href="https://github.com/berkaygurkan/EDS_Logger"><img width="174" src="assets/atlas/eds.svg" alt="EDS Logger: microcontroller and sensor-signal illustration; opens the repository." /></a>
   <a href="https://github.com/berkaygurkan/ThesisQuadruped/pull/1"><img width="174" src="assets/atlas/thesis.svg" alt="ThesisQuadruped: adaptive-control diagram; opens the project setup pull request." /></a>
 </p>
