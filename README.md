@@ -8,7 +8,11 @@ How well can a four-legged robot follow a turn after one of its joints fails? I 
 
 ### [QuadFaultBench](https://github.com/berkaygurkan/QuadFaultBench)
 
-Our benchmark compares six locomotion policies on a simulated Unitree A1. In the [interactive replays](https://berkaygurkan.github.io/QuadFaultBench/#demos), you can watch four policies face the same fault and compare foot contact, body motion and mechanical power as the robot walks.
+Our benchmark compares six locomotion policies on a simulated Unitree A1. The clip below shows four of them responding to the same fault.
+
+<a href="https://berkaygurkan.github.io/QuadFaultBench/#demos"><img src="assets/quadfaultbench.gif" width="800" alt="In a simulated rear-left hip lock, the healthy reference falls while the three fault-trained policies keep walking." /></a>
+
+<sub>One simulated trial on the Unitree A1. The rear-left hip locks two seconds into the clip. [Explore all 14 replays with synchronized measurements →](https://berkaygurkan.github.io/QuadFaultBench/#demos)</sub>
 
 [Project page](https://berkaygurkan.github.io/QuadFaultBench/) · [Methods](https://berkaygurkan.github.io/QuadFaultBench/#methods) · [Results](https://berkaygurkan.github.io/QuadFaultBench/#results) · [Manuscript under review](https://berkaygurkan.github.io/QuadFaultBench/#release)
 
@@ -27,13 +31,16 @@ Our benchmark compares six locomotion policies on a simulated Unitree A1. In the
 ### Project atlas
 
 <p>
-  <a href="https://berkaygurkan.github.io/QuadFaultBench/#demos"><img width="174" src="assets/atlas/jilcfa.svg" alt="QuadFaultBench: quadruped gait and foot-contact illustration; opens the project demos." /></a>
-  <a href="https://github.com/berkaygurkan/EDS_Logger"><img width="174" src="assets/atlas/eds.svg" alt="EDS Logger: microcontroller and sensor-signal illustration; opens the repository." /></a>
-  <a href="https://github.com/berkaygurkan/ThesisQuadruped/pull/1"><img width="174" src="assets/atlas/thesis.svg" alt="ThesisQuadruped: adaptive-control diagram; opens the project setup pull request." /></a>
+  <a href="https://berkaygurkan.github.io/QuadFaultBench/#demos"><img width="49%" src="assets/atlas/quadfaultbench.svg" alt="QuadFaultBench — Fault-tolerant locomotion" /></a>
+  <a href="https://github.com/berkaygurkan/EDS_Logger"><img width="49%" src="assets/atlas/eds.svg" alt="EDS Logger — STM32 firmware &amp; MATLAB" /></a>
 </p>
 
 <p>
-  <a href="https://github.com/muratcanpayir/overtime-studio/pull/1"><img width="174" src="assets/atlas/overtime.svg" alt="Overtime Studio: office pixels inside a desktop window; opens the native macOS pull request." /></a>
-  <a href="https://github.com/muratcanpayir/chalk-and-felt/pull/1"><img width="174" src="assets/atlas/billiards.svg" alt="Billiards: practice shot and timer; opens the billiards pull request." /></a>
-  <a href="https://github.com/muratcanpayir/chalk-and-felt/pull/2"><img width="174" src="assets/atlas/chess.svg" alt="Chess: pieces and chess clock; opens the chess pull request." /></a>
+  <a href="https://github.com/berkaygurkan/ThesisQuadruped/pull/1"><img width="49%" src="assets/atlas/thesis.svg" alt="ThesisQuadruped — Meta-RL for quadrupeds" /></a>
+  <a href="https://github.com/muratcanpayir/overtime-studio/pull/1"><img width="49%" src="assets/atlas/overtime.svg" alt="Overtime Studio — Native window controls" /></a>
+</p>
+
+<p>
+  <a href="https://github.com/muratcanpayir/chalk-and-felt/pull/1"><img width="49%" src="assets/atlas/billiards.svg" alt="Billiards — Shot replay &amp; practice tools" /></a>
+  <a href="https://github.com/muratcanpayir/chalk-and-felt/pull/2"><img width="49%" src="assets/atlas/chess.svg" alt="Chess — Timed games &amp; chess bots" /></a>
 </p>

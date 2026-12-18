@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="224" viewBox="0 0 360 224" role="img" aria-labelledby="title desc">
-<title id="title">OVERTIME STUDIO</title>
-<desc id="desc">A notched desktop contains an overlapping native-style app window and a tiny occupied office floor.</desc>
-<rect width="360" height="224" fill="#101b2b"/>
-<rect x="12.5" y="12.5" width="335" height="199" fill="none" stroke="#233a4c"/>
-<g stroke="#233a4c" fill="none"><path d="M24 164.5h312 M24 40.5h19 M317 24.5h19 M326.5 24v9"/></g>
-<text x="24" y="36" fill="#83d6c5" font-family="monospace" font-size="13" font-weight="bold">04</text>
-<g stroke-linejoin="round" stroke-linecap="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="264" viewBox="0 0 432 264" role="img" aria-labelledby="title desc">
+<title id="title">Overtime Studio</title>
+<desc id="desc">Native window controls</desc>
+<rect x="1" y="1" width="430" height="262" rx="18" fill="#111e2c" stroke="#324459" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="34" font-size="15" font-weight="bold" fill="#ffbf85" letter-spacing="1.6">MACOS</text>
+<path d="M389 39l16-16m-15 0h15v15" fill="none" stroke="#ffbf85" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(18 3) scale(1.1)"><g stroke-linejoin="round" stroke-linecap="round">
 <!-- Enclosure and the small camera cutout are part of the desktop silhouette. -->
-<rect x="61" y="42" width="238" height="111" rx="8" fill="#172d3c" stroke="#83d6c5" stroke-width="2"/>
-<path d="M157 43h45v4q0 4-4 4h-37q-4 0-4-4z" fill="#101b2b"/><circle cx="180" cy="46" r="1.4" fill="#426578"/>
+<rect x="61" y="42" width="238" height="111" rx="8" fill="#172d3c" stroke="#ffbf85" stroke-width="2"/>
+<path d="M157 43h45v4q0 4-4 4h-37q-4 0-4-4z" fill="#111e2c"/><circle cx="180" cy="46" r="1.4" fill="#426578"/>
 <g fill="#365668"><path d="M277 48h6v2h-6z M286 48h7v2h-7z M68 48h12v2H68z M83 48h10v2H83z"/></g>
 <!-- Background inspector peeking from behind the office. -->
 <rect x="115" y="63" width="168" height="74" rx="3" fill="#192f3e" stroke="#477582"/>
@@ -21,12 +21,13 @@
 <path d="M88 129h168 M98 118l-7 12m26-12-7 12m26-12-7 12m26-12-7 12m26-12-7 12m26-12-7 12m26-12-7 12m26-12-7 12" stroke="#2b4855"/>
 <path d="M92 75h37v19H92z M209 75h37v19h-37z" fill="#274b58" stroke="#416674"/><path d="M110 75v19m117-19v19" stroke="#162b37" stroke-width="2"/>
 <g fill="#71939a"><path d="M94 102h20v3H94zm2 3h3v11h-3zm13 0h3v11h-3z M136 102h23v3h-23zm2 3h3v11h-3zm17 0h3v11h-3z M186 102h22v3h-22zm2 3h3v11h-3zm16 0h3v11h-3z"/></g>
-<g fill="#83d6c5"><path d="M98 92h12v8H98zm5 8h2v3h-2z M141 92h13v8h-13zm5 8h2v3h-2z M190 92h12v8h-12zm5 8h2v3h-2z"/></g>
+<g fill="#ffbf85"><path d="M98 92h12v8H98zm5 8h2v3h-2z M141 92h13v8h-13zm5 8h2v3h-2z M190 92h12v8h-12zm5 8h2v3h-2z"/></g>
 <g fill="#1f3846"><path d="M100 94h8v4h-8z M143 94h9v4h-9z M192 94h8v4h-8z"/></g>
 <g fill="#efb367"><path d="M120 92h6v7h-6zm0 9h6v6h-6zm0 4h-6v3h6z M171 92h6v7h-6zm0 9h6v7h-6zm6 4h6v3h-6z"/></g>
 <g fill="#95aeb0"><path d="M122 108h8v3h-8zm4 3h3v5h-3zm-9-3h5v8h-3v-5h-2z M168 108h9v3h-9zm0 3h3v5h-3zm8 0h5v5h-3v-3h-2z"/></g>
-<path d="M234 107h10l-2 9h-6z" fill="#bc8b59"/><path d="M239 107V97m0 8-6-7m6 5 6-8" stroke="#83d6c5" stroke-width="2"/>
-<rect x="144" y="142" width="72" height="7" rx="3" fill="#294553"/><path fill="#83d6c5" d="M153 144h4v3h-4zm14 0h4v3h-4zm14 0h4v3h-4zm14 0h4v3h-4z"/><path fill="#efb367" d="M160 144h4v3h-4zm14 0h4v3h-4zm14 0h4v3h-4zm14 0h4v3h-4z"/>
-</g>
-<text x="24" y="197" fill="#e9edf0" font-family="monospace" font-size="23" font-weight="bold" letter-spacing=".6">OVERTIME STUDIO</text>
-</svg>
+<path d="M234 107h10l-2 9h-6z" fill="#bc8b59"/><path d="M239 107V97m0 8-6-7m6 5 6-8" stroke="#ffbf85" stroke-width="2"/>
+<rect x="144" y="142" width="72" height="7" rx="3" fill="#294553"/><path fill="#ffbf85" d="M153 144h4v3h-4zm14 0h4v3h-4zm14 0h4v3h-4zm14 0h4v3h-4z"/><path fill="#efb367" d="M160 144h4v3h-4zm14 0h4v3h-4zm14 0h4v3h-4zm14 0h4v3h-4z"/>
+</g></g>
+<text x="24" y="211" font-size="29" font-weight="bold" fill="#f4f8ff" letter-spacing="-.7">Overtime Studio</text>
+<text x="24" y="240" font-size="19" fill="#b6c9d9">Native window controls</text>
+</g></svg>
